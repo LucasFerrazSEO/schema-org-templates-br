@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # schema-org-templates-br
 
@@ -15,7 +15,7 @@ fictitious and written from scratch.
 
 The templates, the field guide and the error guide are written in Brazilian
 Portuguese, because the audience is Brazilian businesses and the people
-who build their sites. This README exists in English and Portuguese.
+who build their sites. This README exists in English, Portuguese and Spanish.
 
 ## Contents
 
@@ -29,7 +29,8 @@ who build their sites. This README exists in English and Portuguese.
 - [FAQ](#faq)
 - [Limitations](#limitations)
 - [Methodology](#methodology)
-- [Related projects by the author](#related-projects-by-the-author)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -241,14 +242,24 @@ only when there is visible content to match. Types and properties were
 checked one by one on schema.org, and every template was validated with
 `json.tool` and `jsonld-graph-check` before publication.
 
-## Related projects by the author
+## Learn more
 
-- [structured-data-json-ld](https://github.com/LucasFerrazSEO/structured-data-json-ld):
-  the earlier repository, with a generic `LocalBusiness` example.
-- [jsonld-graph-check](https://github.com/LucasFerrazSEO/jsonld-graph-check):
-  command-line validator for the integrity of a JSON-LD `@graph`.
-- [Online schema generator](https://lucasferrazseo.com/ferramentas/gerador-de-schema-para-seo-e-geo/)
-  (in Portuguese): builds JSON-LD from a form, in the browser.
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é schema markup (dados estruturados)?](https://lucasferrazseo.com/glossario/schema-markup/) (glossary entry, Lucas Ferraz SEO): what structured data is and what changed in 2026.
+- [O que se sabe sobre schema markup e IA em 2026](https://lucasferraz.com/blog/schema-markup-e-citacao-por-ia/) (article on lucasferraz.com): what is known in 2026 about structured data and AI search.
+- [@id no JSON-LD para ligar entidades entre domínios](https://lucasferraz.com/blog/id-no-json-ld-entre-dominios/) (article on lucasferraz.com): how @id links entities across domains, the pattern these templates follow.
+- [Gerador de Schema.org JSON-LD para SEO e GEO](https://lucasferrazseo.com/ferramentas/gerador-de-schema-para-seo-e-geo/) (free online tool, Lucas Ferraz SEO): builds JSON-LD from a form, in the browser.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [structured-data-json-ld](https://github.com/LucasFerrazSEO/structured-data-json-ld): JSON-LD templates for schema.org types, with the Google rich result status of each.
+- [jsonld-graph-check](https://github.com/LucasFerrazSEO/jsonld-graph-check): CLI that validates a JSON-LD @graph: duplicate @id, dangling references, isolated nodes.
+- [faq-schema-parity-check](https://github.com/LucasFerrazSEO/faq-schema-parity-check): CLI that compares the visible FAQ in the HTML with the FAQPage in the JSON-LD.
+- [entity-sameas-check](https://github.com/LucasFerrazSEO/entity-sameas-check): Audit of Organization and Person sameAs in JSON-LD: dead profiles, duplicates, Wikidata cross-check.
+- [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES): Product, content and Google Business Profile category taxonomies in English, Portuguese and Spanish.
 
 ## Contributing
 
