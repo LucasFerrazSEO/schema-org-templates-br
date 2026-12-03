@@ -13,6 +13,8 @@ totalmente qualificado, endereço brasileiro, telefone no formato E.164,
 horário de funcionamento, área atendida, fundador e um `FAQPage` mínimo.
 Todos os dados são fictícios e foram escritos do zero.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 Os modelos, o guia de campos e o guia de erros estão em português do
 Brasil, porque o público são empresas brasileiras e quem faz o site delas.
 Este README existe em inglês, português e espanhol.

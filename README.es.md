@@ -14,6 +14,8 @@ postal brasileña, número de teléfono en E.164, horario de atención, área de
 servicio, fundador y un `FAQPage` mínimo. Todos los datos son ficticios y
 fueron escritos desde cero.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 Las plantillas, la guía de campos y la guía de errores están escritas en
 portugués de Brasil, porque el público son las empresas brasileñas y las
 personas que construyen sus sitios. Este README existe en inglés, portugués y español.

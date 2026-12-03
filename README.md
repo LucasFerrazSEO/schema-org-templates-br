@@ -13,6 +13,8 @@ qualified `@id` values, a Brazilian postal address, an E.164 phone number,
 opening hours, service area, founder and a minimal `FAQPage`. All data is
 fictitious and written from scratch.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 The templates, the field guide and the error guide are written in Brazilian
 Portuguese, because the audience is Brazilian businesses and the people
 who build their sites. This README exists in English, Portuguese and Spanish.

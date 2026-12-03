@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "schema-org-templates-br"
+abstract: "Schema.org JSON-LD templates for Brazil: complete @graph examples for clinics, law and accounting firms, real estate, contractors, news portals and blogs, with Brazilian address and phone formats. By Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/schema-org-templates-br"
+url: "https://lucasferrazseo.com/glossario/schema-markup/"
+keywords:
+  - brazil
+  - generative-engine-optimization
+  - geo
+  - json-ld
+  - local-business
+  - news-articles
+  - open-source
+  - publishers
+  - schema-org
+  - seo
+  - structured-data
+  - templates
