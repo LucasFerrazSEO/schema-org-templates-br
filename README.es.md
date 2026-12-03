@@ -32,7 +32,7 @@ personas que construyen sus sitios. Este README existe en inglés, portugués y 
 | Superficies relacionadas | Resultados enriquecidos de Google, Schema Markup Validator, Prueba de resultados enriquecidos, búsqueda con IA |
 | Limitaciones | Cubre la página de inicio de una empresa con una sola sede y una página de perfil de profesional, sin calificaciones ni reseñas |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Versión en línea | [Gerador de Schema.org JSON-LD para SEO e GEO](https://lucasferrazseo.com/ferramentas/gerador-de-schema-para-seo-e-geo/) |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
