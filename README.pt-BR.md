@@ -19,8 +19,25 @@ Os modelos, o guia de campos e o guia de erros estão em português do
 Brasil, porque o público são empresas brasileiras e quem faz o site delas.
 Este README existe em inglês, português e espanhol.
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Modelos JSON-LD de schema.org para negócios brasileiros de serviço |
+| Para quem é | Empresas brasileiras e quem faz o site delas (desenvolvedores, profissionais de SEO, agências) |
+| Problema que resolve | Exemplos genéricos de JSON-LD trazem endereço e telefone no formato dos EUA e nós soltos que não descrevem uma entidade coerente |
+| O que inclui | 12 modelos por segmento, `@graph` ligado com `@id` totalmente qualificado, endereço brasileiro e telefone E.164, guia de campos, guia de erros, guia de validação |
+| Idioma do conteúdo | Português do Brasil (modelos e guias), README em inglês, português e espanhol |
+| Superfícies relacionadas | Resultados avançados do Google, Schema Markup Validator, Teste de pesquisa aprimorada, busca com IA |
+| Limitações | Cobre a página inicial de um negócio com um endereço e uma página de perfil de profissional, sem avaliações |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Versão online | [Gerador de Schema.org JSON-LD para SEO e GEO](https://lucasferrazseo.com/ferramentas/gerador-de-schema-para-seo-e-geo/) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que o repositório contém](#o-que-o-repositório-contém)
 - [Modelos](#modelos)

@@ -19,8 +19,25 @@ The templates, the field guide and the error guide are written in Brazilian
 Portuguese, because the audience is Brazilian businesses and the people
 who build their sites. This README exists in English, Portuguese and Spanish.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Schema.org JSON-LD templates for Brazilian service businesses |
+| Who it is for | Brazilian businesses and the people who build their sites (developers, SEO professionals, agencies) |
+| Problem it solves | Generic JSON-LD examples bring US address and phone formats and loose nodes that do not describe one coherent entity |
+| What it includes | 12 templates per segment, connected `@graph` with fully qualified `@id`, Brazilian address and E.164 phone, field guide, error guide, validation guide |
+| Content language | Brazilian Portuguese (templates and guides), README in English, Portuguese and Spanish |
+| Related surfaces | Google rich results, Schema Markup Validator, Rich Results Test, AI search |
+| Limitations | Covers the home page of a single-location business and one professional profile page, with no ratings or reviews |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Online version | [Gerador de Schema.org JSON-LD para SEO e GEO](https://lucasferrazseo.com/ferramentas/gerador-de-schema-para-seo-e-geo/) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What is included](#what-is-included)
 - [Templates](#templates)

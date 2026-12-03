@@ -20,8 +20,25 @@ Las plantillas, la guía de campos y la guía de errores están escritas en
 portugués de Brasil, porque el público son las empresas brasileñas y las
 personas que construyen sus sitios. Este README existe en inglés, portugués y español.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Plantillas JSON-LD de schema.org para empresas de servicios brasileñas |
+| Para quién es | Empresas brasileñas y las personas que construyen sus sitios (desarrolladores, profesionales de SEO, agencias) |
+| Problema que resuelve | Los ejemplos genéricos de JSON-LD traen dirección y teléfono en formato de EE. UU. y nodos sueltos que no describen una entidad coherente |
+| Qué incluye | 12 plantillas por segmento, `@graph` enlazado con `@id` totalmente calificado, dirección brasileña y teléfono E.164, guía de campos, guía de errores, guía de validación |
+| Idioma del contenido | Portugués de Brasil (plantillas y guías), README en inglés, portugués y español |
+| Superficies relacionadas | Resultados enriquecidos de Google, Schema Markup Validator, Prueba de resultados enriquecidos, búsqueda con IA |
+| Limitaciones | Cubre la página de inicio de una empresa con una sola sede y una página de perfil de profesional, sin calificaciones ni reseñas |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Versión en línea | [Gerador de Schema.org JSON-LD para SEO e GEO](https://lucasferrazseo.com/ferramentas/gerador-de-schema-para-seo-e-geo/) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué incluye](#qué-incluye)
 - [Plantillas](#plantillas)
